@@ -1,0 +1,1 @@
+# manilatrendtracker-demo
